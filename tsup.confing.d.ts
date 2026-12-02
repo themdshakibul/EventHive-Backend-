@@ -1,3 +1,19 @@
-declare const _default: import("tsup").Options[] | import("tsup").Options | ((overrideOptions: import("tsup").Options) => import("tsup").Options[] | import("tsup").Options | Promise<import("tsup").Options[] | import("tsup").Options>);
-export default _default;
-//# sourceMappingURL=tsup.confing.d.ts.map
+import { defineConfig } from "tsup";
+
+export default defineConfig({
+  entry: ["src/server.ts"],
+  format: ["esm"],
+  target: "esnext",
+  outDir: "dist",
+  clean: true,
+  bundle: true,
+  splitting: false,
+  sourcemap: false,
+
+  banner: {
+    js: `
+        import { createRequire } from "module";
+        const require = createRequire(improt.meta.url)
+        `,
+  },
+});
