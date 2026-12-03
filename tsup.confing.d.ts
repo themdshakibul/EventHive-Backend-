@@ -1,19 +1,4 @@
-import { defineConfig } from "tsup";
+import type { Options } from "tsup";
 
-export default defineConfig({
-  entry: ["src/server.ts"],
-  format: ["esm"],
-  target: "esnext",
-  outDir: "dist",
-  clean: true,
-  bundle: true,
-  splitting: false,
-  sourcemap: false,
-
-  banner: {
-    js: `
-        import { createRequire } from "module";
-        const require = createRequire(improt.meta.url)
-        `,
-  },
-});
+declare const config: Options;
+export default config;
