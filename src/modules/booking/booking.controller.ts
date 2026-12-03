@@ -1,7 +1,7 @@
 import type { Request, Response } from "express";
-import { AppError } from "../../utils/app-error";
-import { sendValidationError } from "../../utils/http-response";
-import { bookingService } from "./booking.service";
+import { AppError } from "../../utils/app-error.js";
+import { sendValidationError } from "../../utils/http-response.js";
+import { bookingService } from "./booking.service.js";
 
 const createBooking = async (req: Request, res: Response) => {
   const payload = req.body;

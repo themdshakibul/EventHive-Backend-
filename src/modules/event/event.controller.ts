@@ -1,8 +1,8 @@
 import type { Request, Response } from "express";
-import { AppError } from "../../utils/app-error";
-import { sendValidationError } from "../../utils/http-response";
-import type { TEventCreate, TEventUpdate } from "./event.interface";
-import { eventService } from "./event.service";
+import { AppError } from "../../utils/app-error.js";
+import { sendValidationError } from "../../utils/http-response.js";
+import type { TEventCreate, TEventUpdate } from "./event.interface.js";
+import { eventService } from "./event.service.js";
 
 const isObjectBody = (body: unknown): body is Record<string, unknown> =>
   body !== null && typeof body === "object" && !Array.isArray(body);

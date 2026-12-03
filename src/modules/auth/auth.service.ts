@@ -1,9 +1,9 @@
 import bcrypt from "bcryptjs";
 import jwt, { type SignOptions } from "jsonwebtoken";
-import { pool } from "../../db";
-import config from "../../config";
-import { AppError } from "../../utils/app-error";
-import type { TSignup, Tauth } from "./auth.interface";
+import { pool } from "../../db/index.js";
+import config from "../../config/index.js";
+import { AppError } from "../../utils/app-error.js";
+import type { TSignup, Tauth } from "./auth.interface.js";
 
 const isDuplicateEmailError = (error: unknown) =>
   typeof error === "object" &&

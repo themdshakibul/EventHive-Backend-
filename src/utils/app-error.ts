@@ -1,4 +1,4 @@
-import type { TFieldError } from "./http-response";
+import type { TFieldError } from "./http-response.js";
 
 export class AppError extends Error {
   constructor(

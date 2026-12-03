@@ -1,6 +1,6 @@
-import { pool } from "../../db";
-import { AppError } from "../../utils/app-error";
-import type { TEventCreate, TEventUpdate } from "./event.interface";
+import { pool } from "../../db/index.js";
+import { AppError } from "../../utils/app-error.js";
+import type { TEventCreate, TEventUpdate } from "./event.interface.js";
 
 type TEventActor = {
   id: number;

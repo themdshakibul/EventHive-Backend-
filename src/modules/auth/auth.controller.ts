@@ -1,6 +1,6 @@
 import type { Request, Response } from "express";
-import { sendValidationError } from "../../utils/http-response";
-import { authService } from "./auth.service";
+import { sendValidationError } from "../../utils/http-response.js";
+import { authService } from "./auth.service.js";
 
 const signupUser = async (req: Request, res: Response) => {
   const payload = req.body;

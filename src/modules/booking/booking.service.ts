@@ -1,6 +1,6 @@
-import { pool } from "../../db";
-import { AppError } from "../../utils/app-error";
-import type { TBookingCreate } from "./booking.interface";
+import { pool } from "../../db/index.js";
+import { AppError } from "../../utils/app-error.js";
+import type { TBookingCreate } from "./booking.interface.js";
 
 const createBookingInDB = async (
   attendeeId: number,

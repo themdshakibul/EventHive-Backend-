@@ -1,8 +1,8 @@
 import type { NextFunction, Request, Response } from "express";
 import jwt, { type JwtPayload } from "jsonwebtoken";
-import { pool } from "../db";
-import config from "../config";
-import { AppError } from "../utils/app-error";
+import { pool } from "../db/index.js";
+import config from "../config/index.js";
+import { AppError } from "../utils/app-error.js";
 
 type TAuthUser = {
   id: number;
